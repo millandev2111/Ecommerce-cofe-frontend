@@ -1,0 +1,15 @@
+http://localhost:1337/api/categories?populate=*
+
+###
+
+http://localhost:1337/api/products?populate=*&filters[category][slug][$eq]=capsula
+
+
+###
+
+http://localhost:1337/api/content-type-builder/content-types/api::product.product
+
+
+###
+
+http://localhost:1337/api/products?filters[slug][$eq]=coffee-danger&populate=*
